@@ -70,6 +70,10 @@ M. Varotto, **F. Heinrichs**, T. Schürg, S. Tomasin and S. Valentin\
 Pre-Prints
 ---
 
+[Sequential Detection of Stable Intervals and Relevant Changes in Nonstationary Time Series](https://arxiv.org/abs/2612.01962)\
+**F. Heinrichs**\
+Submitted for publication (currently under review), 2026
+
 [Self-normalised change point tests that remain pivotal under non-stationarity](https://arxiv.org/abs/2610.39404)\
 **F. Heinrichs** and F. Mies\
 Submitted for publication (currently under review), 2026
